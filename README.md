@@ -30,6 +30,4 @@
 
 <img src="./assets/footer.svg" width="100%" alt="" />
 
-<sub>ASCII-in-motion hero inspired by <a href="https://github.com/aladfar/sungurcasina-ascii">@sungurcasina</a></sub>
-
 </div>
